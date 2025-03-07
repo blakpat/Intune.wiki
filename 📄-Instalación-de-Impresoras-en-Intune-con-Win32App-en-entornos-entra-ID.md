@@ -48,7 +48,7 @@ Este procedimiento detalla la instalación de impresoras de red utilizando Micro
 
 **🛠️ ¿Cómo funciona?**
 
-1️⃣** Configurar el Script**
+1️⃣**Configurar el Script**
 
 Para añadir nuevas impresoras, edita el archivo Request-InstallPrinter.ps1 y ajusta:
 
