@@ -2,9 +2,9 @@
 
 Este procedimiento detalla la instalación de impresoras de red utilizando Microsoft Intune Win32App y PowerShell.
 
-🔗 Referencia Instalar impresoras en Intune con Win32Apps y PowerShell
 
-📌 Componentes Principales
+
+📌 ## **Componentes Principales**
 
 **📂 Drivers de la Impresora para Canon Universal Print Driver PLC6**
 
