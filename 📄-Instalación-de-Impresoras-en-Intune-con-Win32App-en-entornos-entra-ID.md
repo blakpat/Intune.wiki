@@ -1,4 +1,4 @@
-📄 Instalación de Impresoras en Intune con Win32App en entornos entra ID
+**📄 Instalación de Impresoras en Intune con Win32App en entornos entra ID**
 
 Este procedimiento detalla la instalación de impresoras de red utilizando Microsoft Intune Win32App y PowerShell.
 
@@ -6,7 +6,7 @@ Este procedimiento detalla la instalación de impresoras de red utilizando Micro
 
 📌 Componentes Principales
 
-📂 Drivers de la Impresora para Canon Universal Print Driver PLC6
+**📂 Drivers de la Impresora para Canon Universal Print Driver PLC6**
 
 •	cnp60m.cat → Archivos necesario
 
@@ -14,7 +14,7 @@ Este procedimiento detalla la instalación de impresoras de red utilizando Micro
 
 •	GPPCL6.cab → Archivos necesario
 
-📂 Scripts
+📂 **Scripts**
 
 •	Install-Printer.ps1 → Instala la impresora y el driver.
 
@@ -23,7 +23,7 @@ Este procedimiento detalla la instalación de impresoras de red utilizando Micro
 •	Request-InstallPrinter.ps1 → Script principal creado por mi para el despliegue
 
 
- 📖 Funcionalidades del Script Request-InstallPrinter.ps1:
+ **📖 Funcionalidades del Script Request-InstallPrinter.ps1:**
 
 🔹 Parámetros de configuración del Azure Blob Storage
 
@@ -38,7 +38,7 @@ Este procedimiento detalla la instalación de impresoras de red utilizando Micro
 🔹 Verificar si el script de instalación existe antes de ejecutarlo
 
 
-📂 Paquete Win32 para Intune
+📂 **Paquete Win32 para Intune**
 
 •	Request-InstallPrinter.intunewin
 
@@ -46,9 +46,9 @@ Este procedimiento detalla la instalación de impresoras de red utilizando Micro
 
 
 
-🛠️ ¿Cómo funciona?
+**🛠️ ¿Cómo funciona?**
 
-1️⃣ Configurar el Script
+1️⃣** Configurar el Script**
 
 Para añadir nuevas impresoras, edita el archivo Request-InstallPrinter.ps1 y ajusta:
 
@@ -76,7 +76,7 @@ Para añadir nuevas impresoras, edita el archivo Request-InstallPrinter.ps1 y aj
 ![image](https://github.com/user-attachments/assets/57bd7b1c-8fd6-48a1-9fc3-e774ebd65b33)
 
 
-2️⃣ Empaquetar el Script  Request-InstallPrinter.ps1 en Formato IntuneWin
+2️⃣ **Empaquetar el Script  Request-InstallPrinter.ps1 en Formato IntuneWin**
 
 Ejecuta IntuneWinAppUtil.exe desde la línea de comandos (CMD) y proporciona:
 
@@ -89,7 +89,7 @@ Ejecuta IntuneWinAppUtil.exe desde la línea de comandos (CMD) y proporciona:
 ![image](https://github.com/user-attachments/assets/b68451f2-07cf-4b14-b9c8-54b14526fdde)
 
  
-3️⃣ Subir los archivos al Blob Storage
+**3️⃣ Subir los archivos al Blob Storage**
 
 Asegúrate de cargar los siguientes archivos:
 
@@ -103,7 +103,7 @@ Asegúrate de cargar los siguientes archivos:
 
 ✅ Remove-Printer.ps1
 
-4️⃣ Crear la aplicación Win32 en Intune
+**4️⃣ Crear la aplicación Win32 en Intune**
 
 📌 Sección Aplicaciones
 
