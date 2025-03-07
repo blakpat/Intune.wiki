@@ -105,7 +105,7 @@ Asegúrate de cargar los siguientes archivos:
 
 ## 4️⃣ Crear la aplicación Win32 en Intune
 
-# 📌 Sección Aplicaciones
+## 📌 Sección Aplicaciones
 
 
 •	Tipo de aplicación: Aplicación de Windows (Win32)
@@ -114,7 +114,7 @@ Asegúrate de cargar los siguientes archivos:
 
 •	Completar los campos: Nombre, Descripción, Publicador y Logo.
 
-# 📌 Sección Programa
+## 📌 Sección Programa
 
 
 •	Comando de instalación: powershell.exe -ExecutionPolicy Bypass -File Request-InstallPrinter.ps1
@@ -126,12 +126,12 @@ Asegúrate de cargar los siguientes archivos:
 •	Comportamiento de reinicio: Ninguna acción específica
 
 
-# 📌 Sección Requisitos
+## 📌 Sección Requisitos
 
 
 Completar los campos obligatorios según el entorno.
 
-# 📌 Sección Detección
+## 📌 Sección Detección
 
 
 •	Regla de detección: Archivo
@@ -144,7 +144,7 @@ Completar los campos obligatorios según el entorno.
 
 •	Asociado a una app de 32 bits en clientes de 64 bits: ❌ No
 
-# 📌 Sección Asignación
+## 📌 Sección Asignación
 
 Asignar la aplicación a los usuarios o dispositivos necesarios.
 
