@@ -4,7 +4,7 @@ Este procedimiento detalla la instalación de impresoras de red utilizando Micro
 
 
 
-📌 ## **Componentes Principales**
+## 📌 Componentes Principales
 
 **📂 Drivers de la Impresora para Canon Universal Print Driver PLC6**
 
