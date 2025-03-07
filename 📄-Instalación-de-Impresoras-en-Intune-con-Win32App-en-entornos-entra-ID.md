@@ -48,7 +48,7 @@ Este procedimiento detalla la instalación de impresoras de red utilizando Micro
 
 **🛠️ ¿Cómo funciona?**
 
-1️⃣**Configurar el Script**
+## 1️⃣Configurar el Script
 
 Para añadir nuevas impresoras, edita el archivo Request-InstallPrinter.ps1 y ajusta:
 
@@ -76,7 +76,7 @@ Para añadir nuevas impresoras, edita el archivo Request-InstallPrinter.ps1 y aj
 ![image](https://github.com/user-attachments/assets/57bd7b1c-8fd6-48a1-9fc3-e774ebd65b33)
 
 
-2️⃣ **Empaquetar el Script  Request-InstallPrinter.ps1 en Formato IntuneWin**
+## 2️⃣ Empaquetar el Script  Request-InstallPrinter.ps1 en Formato IntuneWin
 
 Ejecuta IntuneWinAppUtil.exe desde la línea de comandos (CMD) y proporciona:
 
@@ -89,7 +89,7 @@ Ejecuta IntuneWinAppUtil.exe desde la línea de comandos (CMD) y proporciona:
 ![image](https://github.com/user-attachments/assets/b68451f2-07cf-4b14-b9c8-54b14526fdde)
 
  
-**3️⃣ Subir los archivos al Blob Storage**
+## 3️⃣ Subir los archivos al Blob Storage
 
 Asegúrate de cargar los siguientes archivos:
 
@@ -103,7 +103,7 @@ Asegúrate de cargar los siguientes archivos:
 
 ✅ Remove-Printer.ps1
 
-**4️⃣ Crear la aplicación Win32 en Intune**
+## 4️⃣ Crear la aplicación Win32 en Intune
 
 📌 Sección Aplicaciones
 
