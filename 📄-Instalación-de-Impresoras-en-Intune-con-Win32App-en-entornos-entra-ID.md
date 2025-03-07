@@ -107,6 +107,7 @@ Asegúrate de cargar los siguientes archivos:
 
 📌 Sección Aplicaciones
 
+
 •	Tipo de aplicación: Aplicación de Windows (Win32)
 
 •	Subir el archivo .intunewin.
@@ -114,6 +115,7 @@ Asegúrate de cargar los siguientes archivos:
 •	Completar los campos: Nombre, Descripción, Publicador y Logo.
 
 📌 Sección Programa
+
 
 •	Comando de instalación: powershell.exe -ExecutionPolicy Bypass -File Request-InstallPrinter.ps1
 
@@ -126,9 +128,11 @@ Asegúrate de cargar los siguientes archivos:
 
 📌 Sección Requisitos
 
+
 Completar los campos obligatorios según el entorno.
 
 📌 Sección Detección
+
 
 •	Regla de detección: Archivo
 
