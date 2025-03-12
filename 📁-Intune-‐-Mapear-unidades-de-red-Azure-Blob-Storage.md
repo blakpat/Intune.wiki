@@ -21,11 +21,11 @@ Este script de PowerShell permite montar o desmontar una unidad de red en dispos
 
 **El script se debe ejecutar con el siguiente formato:**
 
-`powershell.exe -ExecutionPolicy Bypass -File .\DeployDriveMapping.ps1 -Action "Mount"`
+`powershell.exe -ExecutionPolicy Bypass -File DeployDriveMapping.ps1 -Action "Mount"`
 
 **Para desmontar la unidad:**
 
-`powershell.exe -ExecutionPolicy Bypass -File .\DeployDriveMapping.ps1 -Action "Unmount"`
+`powershell.exe -ExecutionPolicy Bypass -File DeployDriveMapping.ps1 -Action "Unmount"`
 
 ## 🛠️ Configuración en Intune
 
