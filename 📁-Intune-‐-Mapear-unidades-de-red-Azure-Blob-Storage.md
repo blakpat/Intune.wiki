@@ -38,7 +38,7 @@ Este script de PowerShell permite montar o desmontar una unidad de red en dispos
 **3.** 🔑 Configurar el script para ejecutarse con permisos elevados.
 
 
-**4.**🔍 Definir reglas de detección basadas en la existencia de la unidad de red
+**4.**  🔍 Definir reglas de detección basadas en la existencia de la unidad de red
 
 
 ## 📜 Registro de Eventos
