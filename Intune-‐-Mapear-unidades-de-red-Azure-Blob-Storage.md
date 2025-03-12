@@ -25,9 +25,13 @@ Dentro del script, se deben personalizar las siguientes variables:
 `$DriveLetter = "Y"  # Letra de unidad asignada`
 
 `$NetworkPath = "\\TU_URL\carpeta"  # Ruta de red`
+
 `$CredentialTarget = "TU_URL"  # Nombre del servidor`
+
 `$UserName = "localhost\TU_USUARIO"  # Usuario de la red`
+
 `$Password = "TU_CLAVE"  `
+
 `$LogFile = "C:\2azure\LogFile.log"  # Ruta del archivo de log`
 
 ## Uso del Script
