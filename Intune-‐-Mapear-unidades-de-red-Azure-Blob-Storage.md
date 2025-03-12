@@ -22,12 +22,13 @@ Este script en PowerShell permite montar y desmontar una unidad de red en Window
 
 Dentro del script, se deben personalizar las siguientes variables:
 
-`$DriveLetter = "Y"  # Letra de unidad asignada
-$NetworkPath = "\\TU_URL\carpeta"  # Ruta de red
-$CredentialTarget = "TU_URL"  # Nombre del servidor
-$UserName = "localhost\TU_USUARIO"  # Usuario de la red
-$Password = "TU_CLAVE"  # Contraseña (se recomienda manejar credenciales de forma segura)
-$LogFile = "C:\2azure\LogFile.log"  # Ruta del archivo de log`
+`$DriveLetter = "Y"  # Letra de unidad asignada`
+
+`$NetworkPath = "\\TU_URL\carpeta"  # Ruta de red`
+`$CredentialTarget = "TU_URL"  # Nombre del servidor`
+`$UserName = "localhost\TU_USUARIO"  # Usuario de la red`
+`$Password = "TU_CLAVE"  `
+`$LogFile = "C:\2azure\LogFile.log"  # Ruta del archivo de log`
 
 ## Uso del Script
 
