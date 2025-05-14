@@ -121,7 +121,8 @@ Servidor RADIUS alojado en Azure
 
 * Formato: .cer
 
-![image](https://github.com/user-attachments/assets/426d31ba-3d77-482e-8153-c9966767aba1)
+![image](https://github.com/user-attachments/assets/bf11e2af-b693-42d5-92e1-3148b1b1bcc5)
+
 
 ## 🌐 Configuración del Servidor RADIUS en UniFi
 **Pasos:**
