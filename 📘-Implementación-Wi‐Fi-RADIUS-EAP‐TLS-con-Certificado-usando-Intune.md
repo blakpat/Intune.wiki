@@ -89,7 +89,7 @@ Servidor RADIUS alojado en Azure
 
 * Certificate type Device
 
-* Subject name format CN={{AAD_Device_ID}},OU=Windows,OU=Devices,O=VINCLE,C=ES
+* Subject name format CN={{AAD_Device_ID}},OU=Windows,OU=Devices,O=TU DOMINIO,C=XX
 
 * Certificate validity period 1 Years
 
