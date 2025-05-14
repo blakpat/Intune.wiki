@@ -51,7 +51,7 @@ Se emplean las siguientes aplicaciones desde el Azure Marketplace para simplific
 
 * Simplifica la configuración del flujo de certificados de usuario/dispositivo
 
-📡 [EasyRadius](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/justsoftwareaps1663178247196.saas-easy-radius-per-seat?tab=Overview) 
+ [EasyRadius](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/justsoftwareaps1663178247196.saas-easy-radius-per-seat?tab=Overview) 
 Servidor RADIUS alojado en Azure
 
 * Integra directamente con certificados emitidos por EasyScep
@@ -64,7 +64,7 @@ Servidor RADIUS alojado en Azure
 
 ## 🧩 Políticas a desplegar en Intune
 
-**1. 📶 17.3GPO Radius Perfil Wifi**
+## 1.GPO Radius Perfil Wifi
 
 * Tipo: Perfil de configuración de Wi-Fi
 
@@ -85,7 +85,7 @@ Servidor RADIUS alojado en Azure
 
 > ⚠️ Importante: Asignar este perfil solo a dispositivos unidos a Azure AD que requieran acceso al Wi-Fi empresarial.
 
-## 2. 🔐 17.1GPO Radius Cloud Certificado SCEP
+## 2.GPO Radius Cloud Certificado SCEP
 
 * Certificate type Device
 
@@ -101,7 +101,7 @@ Servidor RADIUS alojado en Azure
 
 * Hash algorithm SHA-2
 
-* Root Certificate 17.1GPO Radius Cloud Certificado CA
+* Root Certificate GPO Radius Cloud Certificado CA
 
 * Extended key usage Client Authentication 1.3.6.1.5.5.7.3.2
 
@@ -111,7 +111,7 @@ Servidor RADIUS alojado en Azure
 
 ![image](https://github.com/user-attachments/assets/dab852c5-0444-40e3-a421-3095d9b13f97)
 
-## 3. 🏢 17.1GPO Radius Cloud Certificado CA
+## 3.GPO Radius Cloud Certificado CA
 
 * Tipo: Certificado raíz confiable
 
@@ -136,7 +136,7 @@ Settings → WiFi → [Nombre de la red] → Security.
 
    * IP del servidor RADIUS
 
-   * Puerto: 2124
+   * Puerto: 2124 o 1812 (Revisar en EasyScep que puerto tiene)
 
    * Shared Secret: (debe coincidir con el configurado en el servidor RADIUS)
 
