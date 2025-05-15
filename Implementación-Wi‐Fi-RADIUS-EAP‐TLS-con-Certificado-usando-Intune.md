@@ -155,3 +155,20 @@ Settings → WiFi → [Nombre de la red] → Security.
 **Podemos ver el resultado de las conexiones en el portal de EasyRadius**
 
 ![image](https://github.com/user-attachments/assets/64ddbf31-6b0a-49e9-a8e9-cc2f0734d484)
+
+# 📘 Cumplimiento con ISO/IEC 27001
+
+
+Este despliegue está alineado con los siguientes controles de seguridad de la norma ISO/IEC 27001:
+
+| Control ISO 27001 | Cumplimiento |
+| --- | --- |
+| **A.5.15** Control de acceso | EAP-TLS + certificados gestionados en Intune |
+| **A.5.17** Gestión de identidades | Azure AD centraliza el acceso a portales |
+| **A.5.18** Gestión de credenciales | Sin contraseñas adicionales, solo identidad federada |
+| **A.8.20** Seguridad en redes | WPA2/WPA3-Enterprise + RADIUS con certificados |
+| **A.8.28** Gestión de certificados | EasyScep gestiona el ciclo de vida de los certificados |
+| **A.7.4** Registro de eventos | Logs de EasyRadius y Azure AD para trazabilidad |
+
+
+
