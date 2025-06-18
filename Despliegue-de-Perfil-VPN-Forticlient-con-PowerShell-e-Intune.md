@@ -16,6 +16,9 @@
 
 # Despliegue de Perfil VPN Forticlient  con PowerShell e Intune
 
+## [👉Todo el Material aqui👈](https://github.com/blakpat/Intune/tree/main/Intune%20-%20Despliegue%20de%20Perfil%20VPN%20Forticlient%20con%20PowerShell%20e%20Intune)
+
+
 ## 🎯 Propósito
 
 Automatizar la configuración de una conexión VPN en dispositivos Windows mediante un script de PowerShell distribuido con Microsoft Intune. El script descarga un archivo `.reg` desde un blob de Azure, lo guarda localmente y lo importa al registro de Windows en la rama de 64 bits.
