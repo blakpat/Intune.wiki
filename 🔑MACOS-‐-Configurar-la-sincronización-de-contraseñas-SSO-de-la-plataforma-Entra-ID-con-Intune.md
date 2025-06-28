@@ -28,8 +28,7 @@
 
 ## 1. Alta de dispositivos en Apple Business
 
-* Se registran los dispositivos usando el ID de las compras.
-
+* Se registran los dispositivos usando el ID de las compras o  o con la app de gestión desde un iphone **⚠(Pendiente de crear la documentación)**
 
 ## 1.1. Registro de dispositivos usando el ID de compras
 
