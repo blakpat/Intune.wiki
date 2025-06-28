@@ -2,14 +2,14 @@ Este documento detalla el proceso para bloquear dispositivos de almacenamiento U
 
 ## 📚 Tabla de Contenidos
 
-1.  [Pasos para Configurar la Política](https://github.com/blakpat/Intune/wiki/_new#1--pasos-para-configurar-la-pol%C3%ADtica)
+1.  [Pasos para Configurar la Política](https://github.com/blakpat/Intune/wiki/%F0%9F%94%90Bloquear-USB-de-Almacenamiento-con-Microsoft-Intune#1--pasos-para-configurar-la-pol%C3%ADtica)
     * [Acceder a Microsoft Intune](#)
     * [Navegar a la Sección de Dispositivos](#)
     * [Crear un Nuevo Perfil de Configuración:](#)
     * [Configurar el Perfil:](#)
     *  [Asignar la Política](#)
 
-2.  [Validación y Verificación](https://github.com/blakpat/Intune/wiki/_new#2-validaci%C3%B3n-y-verificaci%C3%B3n)
+2.  [Validación y Verificación](https://github.com/blakpat/Intune/wiki/%F0%9F%94%90Bloquear-USB-de-Almacenamiento-con-Microsoft-Intune#2-validaci%C3%B3n-y-verificaci%C3%B3n)
     - [Prueba de Conectividad:](#)
 
 4.  [Resultado Esperado](#)
