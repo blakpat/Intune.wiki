@@ -35,13 +35,14 @@ Este procedimiento describe cómo instalar y configurar de forma silenciosa las 
 1. Coloca todos los archivos en una carpeta.  
 2. Usa la herramienta **IntuneWinAppUtil** para generar el paquete `.intunewin`.  
 
+<img width="479" height="70" alt="image" src="https://github.com/user-attachments/assets/fbafec5c-7206-4aa9-901d-43625cac3103" />
 
 
 ⚙️Configuración en Intune
 --------------------------
 
 ### Comando de instalación
-powershell.exe -ExecutionPolicy Bypass -WindowStyle Hidden -File KubeInstall.ps1
+`powershell.exe -ExecutionPolicy Bypass -WindowStyle Hidden -File KubeInstall.ps1`
 
 ### Comando de desinstalación
 
@@ -50,6 +51,9 @@ powershell.exe -ExecutionPolicy Bypass -WindowStyle Hidden -File KubeInstall.ps1
 ### Comportamiento de instalación
 
 * **Silencioso para el usuario** (sin ventanas emergentes ni interacción).
+### Reglas de detección
+
+<img width="562" height="344" alt="image" src="https://github.com/user-attachments/assets/643e75bb-00fb-45b3-ba01-d6e1d6706a90" />
 
 
 Funcionamiento del Script KubeInstall.ps1
