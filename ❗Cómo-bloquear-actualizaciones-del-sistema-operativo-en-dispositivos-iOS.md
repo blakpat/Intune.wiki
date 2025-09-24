@@ -1,12 +1,11 @@
-****Cómo bloquear actualizaciones del sistema operativo en dispositivos iOS**** ****mediante la política de configuración de Intune****
----------------------------------------------------------------------------------------------------------------------------------------
-
 Debemos crear una política de configuración que posponga las actualizaciones del sistema operativo en el dispositivo del usuario final para bloquearlas o instalar cualquier versión específica. Podemos restringir que los usuarios actualicen sus dispositivos hasta un máximo de 90 días. Veamos cómo crear una restricción de dispositivo para bloquear las actualizaciones del sistema operativo.
+
+
+## **Pasos para configurar la política en Intune**
+
 *   **Inicie sesión**  en el  [**Centro de administración de Microsoft Endpoint Manager**](https://intune.microsoft.com)  https://intune.microsoft.com.
 *   Haga clic en  **Dispositivos**  >   **iOS/iPadOS**  > **Perfiles de configuración**
 *   Haga clic en **Crear perfiles**
-
------
 
 
 
