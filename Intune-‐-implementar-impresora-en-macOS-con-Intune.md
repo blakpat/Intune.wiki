@@ -4,7 +4,7 @@ Este script permite implementar impresoras en dispositivos macOS mediante Intune
 
 Antes de desplegar el script, asegúrate de modificar los siguientes valores:
 
-Puedes encontrar el script en el repo ---> [REPO](https://grupovincle.sharepoint.com/sites/EventosClientes/_layouts/15/versions.aspx?FileName=Doc%20%20Jornadas%20Vincle%2F2025%2FBrief%5Fstatus%2FBrief%20Jornadas%202025%2Epptx&list=83ec5582-ae07-4c0e-a7f3-a6c9711d7a28&ID=1740&col=Number&order=a)
+Puedes encontrar el script en el repo ---> [REPO](https://github.com/blakpat/Intune/tree/main/Intune%20-%20implementar%20impresora%20en%20macOS%20con%20Intune)
 
 | Parámetro           | Qué poner                                                            |
 |---------------------|----------------------------------------------------------------------|
